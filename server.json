@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.creditseason/mcp-server",
+  "title": "Credit Season — South African Loan Comparison",
+  "description": "Check South African loan terms and distinguish direct lenders from matching services.",
+  "version": "1.0.0",
+  "websiteUrl": "https://creditseason.com/mcp-server/",
+  "repository": {
+    "url": "https://github.com/meelis545/creditseason-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://creditseason.com/creditseason-mcp-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://creditseason.com/mcp"
+    }
+  ]
+}

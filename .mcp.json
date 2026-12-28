@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "creditseason": {
+      "type": "http",
+      "url": "https://creditseason.com/mcp"
+    }
+  }
+}

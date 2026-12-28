@@ -1,0 +1,25 @@
+{
+  "name": "creditseason",
+  "version": "1.0.0",
+  "description": "Check South African loan terms and distinguish direct lenders from matching services.",
+  "author": {
+    "name": "Credit Season OÜ",
+    "email": "credit@creditseason.com",
+    "url": "https://creditseason.com/mcp-server/"
+  },
+  "homepage": "https://creditseason.com/mcp-server/",
+  "repository": "https://github.com/meelis545/creditseason-mcp",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "south-africa",
+    "personal-loans",
+    "consumer-credit",
+    "loan-comparison",
+    "financial-data",
+    "afrikaans",
+    "streamable-http"
+  ],
+  "logo": "icon.png"
+}

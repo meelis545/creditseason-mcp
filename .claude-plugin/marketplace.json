@@ -1,0 +1,21 @@
+{
+  "name": "creditseason",
+  "owner": {
+    "name": "Credit Season OÜ",
+    "email": "credit@creditseason.com",
+    "url": "https://creditseason.com/mcp-server/"
+  },
+  "metadata": {
+    "description": "Check South African loan terms and distinguish direct lenders from matching services.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "creditseason",
+      "source": "./",
+      "description": "Check South African loan terms and distinguish direct lenders from matching services.",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
+}
