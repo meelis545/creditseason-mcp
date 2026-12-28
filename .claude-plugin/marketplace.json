@@ -7,14 +7,14 @@
   },
   "metadata": {
     "description": "Check South African loan terms and distinguish direct lenders from matching services.",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
       "name": "creditseason",
       "source": "./",
       "description": "Check South African loan terms and distinguish direct lenders from matching services.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "strict": true
     }
   ]

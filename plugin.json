@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "creditseason",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check South African loan terms and distinguish direct lenders from matching services.",
   "author": {
     "name": "Credit Season OÜ",
