@@ -1,5 +1,7 @@
 <p align="center"><img src="icon.png" width="120" height="120" alt="Credit Season logo"></p>
 
+[![Credit Season MCP connector](https://glama.ai/mcp/connectors/com.creditseason/mcp-server/badges/score.svg)](https://glama.ai/mcp/connectors/com.creditseason/mcp-server)
+
 # Credit Season MCP Server
 
 A provider advertises loans of up to R4,000. Does that mean you can borrow R3,000 for three months? The amount fits, but the repayment period may be missing.
