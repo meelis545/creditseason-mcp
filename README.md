@@ -111,6 +111,6 @@ This repository also has the files of a Claude Code plugin with the server setti
 
 Only send the filters needed for the comparison. Leave out names, ID numbers, income, bank statements and account details. If a figure looks wrong, send the product name and public source URL to the support address below. Please keep personal financial information out of public GitHub issues.
 
-The server does not store your amounts, terms, questions or answers. It keeps daily totals of calls per tool and result type. Cloudflare hosts the server and uses the IP address for a one-minute rate limit. Its technical request logs are kept for up to 7 days and can include the IP address and the name of the client, but not the content of the request. Details are in the [privacy section of the documentation](https://creditseason.com/mcp-server/#privacy).
+The server does not store your amounts, terms, questions or answers. It keeps daily totals of calls per tool, result type and kind of client, such as Claude, OpenAI or robot. Cloudflare hosts the server and uses the IP address for a one-minute rate limit. Its technical request logs are kept for up to 7 days and can include the IP address and the name of the client, but not the content of the request. Details are in the [privacy section of the documentation](https://creditseason.com/mcp-server/#privacy).
 
 Credit Season is run by Credit Season OÜ, which is not a lender. Support: [credit@creditseason.com](mailto:credit@creditseason.com)
